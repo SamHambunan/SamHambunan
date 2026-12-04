@@ -3,7 +3,9 @@
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=samhambunan&label=Profile%20views&color=0e75b6&style=flat" alt="samhambunan" /> </p>
 
-  ![snake gif](https://github.com/samhambunan/samhambunan/blob/output/github-snake-dark.svg)
+<p align="center">
+  <img src="sam.gif" style="display: block; margin-left: auto; margin-right: auto;" />
+</p>
 
 # About Me
 
