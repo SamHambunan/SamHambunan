@@ -7,30 +7,23 @@
 
 # About Me
 
-I'm an **IT student and Backend, Cloud & DevOps Engineer** focused on building scalable, reliable, and production-ready applications.
-
-My core development stack is **Laravel (PHP)** for backend engineering and **React** for frontend development. I'm also focused on **cloud infrastructure, DevOps, system design, APIs, databases, caching, and automation**.
+I'm an **IT student and Backend, Cloud & DevOps Engineer** focused on designing, building, and operating reliable software systems. I work primarily with **Laravel and PHP** for backend development and **React** for frontend development. My interests span application architecture, cloud infrastructure, deployment automation, and production reliability.
 
 ## Core Stack
 
-* **Backend:** Laravel, PHP, REST APIs
-* **Frontend:** React, Vite, Tailwind CSS
-* **DevOps:** Docker, CI/CD, Linux
-* **Cloud:** Cloud Infrastructure, Networking, IAM
-* **Infrastructure:** Kubernetes, Terraform
-* **Systems:** Redis, Queues, Distributed Systems
-* **Architecture:** System Design, Scalability, Reliability
+- **Backend & Data** — Laravel, PHP, REST APIs, graphQL, WebSockets, WebHooks, GRPC , MySQL, PostgreSQL, MongoDB, Redis, queues
+- **Frontend** — React, Vite, Tailwind CSS
+- **Cloud & Infrastructure** — AWS, IAM, EC2, VPC, S3, Terraform, Ansible
+- **DevOps** — Linux, Bash, Git, Nginx, PHP-FPM, Docker, Docker Compose, GitHub Actions
+- **Orchestration & Observability** — Kubernetes, Helm, Prometheus, Grafana, structured logging, metrics, tracing
 
 ## Current Focus
 
-* Kubernetes & container orchestration
-* Cloud infrastructure
-* Infrastructure as Code with Terraform
-* Advanced CI/CD
-* Observability & monitoring
-* Security & reliability
-* Distributed systems
-* Platform engineering
+- **Platform engineering** — Reusable deployment workflows and self-service infrastructure
+- **Distributed systems** — Data consistency, event-driven architecture, and fault tolerance
+- **Site reliability engineering** — Service-level objectives, incident response, and disaster recovery
+- **Cloud architecture** — Multi-environment design, performance, and cost optimization
+- **DevSecOps** — Software supply chain security, least-privilege access, and automated security checks
 
 
 
